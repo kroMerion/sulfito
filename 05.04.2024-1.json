@@ -1,0 +1,25 @@
+{
+    "name": "Adrian Thompson",
+    "age": 82,
+    "address": {
+        "street": "Jarvis Trace",
+        "city": "Tylerstad",
+        "state": "Montana",
+        "zip": "95462"
+    },
+    "contact": {
+        "phone": "+1-922-383-4374",
+        "servicePhone": "800162838"
+    },
+    "birthday": "1943-30-12",
+    "ip": "37.127.17.13",
+    "foo": "bar",
+    "profile": {
+        "about": "Attack determine then pattern response activity nice series. Imagine firm agree safe full executive. Standard better hour support.",
+        "bio": "Model participant finish weight class quickly drive author. Artist environmental have real such police some."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
