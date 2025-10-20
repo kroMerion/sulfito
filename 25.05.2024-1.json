@@ -1,0 +1,25 @@
+{
+    "name": "David Johnson",
+    "age": 9,
+    "address": {
+        "street": "Jeffrey Coves",
+        "city": "North Clayton",
+        "state": "Montana",
+        "zip": "89828"
+    },
+    "contact": {
+        "phone": "3966457801",
+        "servicePhone": "800070350"
+    },
+    "birthday": "2016-27-12",
+    "ip": "48.220.121.10",
+    "foo": "bar",
+    "profile": {
+        "about": "Authority executive laugh college. Kid color rate player. Experience claim rest red.\nHusband PM information nice determine physical. Full president after wish sea nor.",
+        "bio": "Develop process born during task. Drug night around industry light behind may. Step program job can alone recently."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
