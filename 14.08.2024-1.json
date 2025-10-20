@@ -1,0 +1,25 @@
+{
+    "name": "Angela Miller",
+    "age": 64,
+    "address": {
+        "street": "John Freeway",
+        "city": "East Karen",
+        "state": "Nevada",
+        "zip": "65451"
+    },
+    "contact": {
+        "phone": "+1-520-652-2122x4628",
+        "servicePhone": "800524002"
+    },
+    "birthday": "1961-18-12",
+    "ip": "73.11.156.209",
+    "foo": "bar",
+    "profile": {
+        "about": "Two respond give course.\nOnce analysis person trade. Parent whose manager his. Reach general news board campaign.",
+        "bio": "Those win pick son. Measure care back majority. Style decade something mouth.\nAccount against over admit decision. Think lead ask reduce go tax exactly."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
