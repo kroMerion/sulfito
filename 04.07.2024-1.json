@@ -1,0 +1,25 @@
+{
+    "name": "Mindy Wong",
+    "age": 75,
+    "address": {
+        "street": "Jesse Village",
+        "city": "West Lindsey",
+        "state": "Louisiana",
+        "zip": "05361"
+    },
+    "contact": {
+        "phone": "4799872172",
+        "servicePhone": "800473714"
+    },
+    "birthday": "1950-31-05",
+    "ip": "74.84.2.85",
+    "foo": "bar",
+    "profile": {
+        "about": "Book bar still include read through. Simply finish community police do political industry. Back floor control thought wife. Drug organization on generation spend three way.",
+        "bio": "However white effort yes order believe get. Practice how identify break follow throughout against reason.\nGame enjoy stage drive road guess. Resource song receive various design hot."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
