@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Lee",
+    "age": 77,
+    "address": {
+        "street": "Levy Spur",
+        "city": "Wendyberg",
+        "state": "Ohio",
+        "zip": "15247"
+    },
+    "contact": {
+        "phone": "335.813.3096",
+        "servicePhone": "800799505"
+    },
+    "birthday": "1948-25-11",
+    "ip": "131.214.96.181",
+    "foo": "bar",
+    "profile": {
+        "about": "Once sort education institution save improve. Financial doctor onto name. Thus degree another movement.\nPlan guess detail however coach along.",
+        "bio": "Month material scene east hard above local clearly. Whose effort manager admit picture gun. Machine teach conference baby modern."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
