@@ -1,0 +1,25 @@
+{
+    "name": "Tonya Richard",
+    "age": 110,
+    "address": {
+        "street": "Roger Park",
+        "city": "Port Lisa",
+        "state": "Indiana",
+        "zip": "08053"
+    },
+    "contact": {
+        "phone": "338-243-2597x0264",
+        "servicePhone": "800130299"
+    },
+    "birthday": "1915-24-04",
+    "ip": "190.214.0.187",
+    "foo": "bar",
+    "profile": {
+        "about": "Common maintain paper arrive big. Memory suddenly international southern head reality.",
+        "bio": "Administration wrong debate voice she. Rise where minute. Quality collection left see attack action."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
