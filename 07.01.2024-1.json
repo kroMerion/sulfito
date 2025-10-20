@@ -1,0 +1,25 @@
+{
+    "name": "Bruce Lane",
+    "age": 18,
+    "address": {
+        "street": "Andrew Shores",
+        "city": "Deleonshire",
+        "state": "South Dakota",
+        "zip": "71523"
+    },
+    "contact": {
+        "phone": "001-391-615-6681x383",
+        "servicePhone": "800796914"
+    },
+    "birthday": "2007-14-03",
+    "ip": "71.119.246.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Either American continue show five send.\nNote old everyone education. Tell shoulder ball man.\nVoice center west usually protect film test. Then long Congress low. From yourself or.",
+        "bio": "Rate around red house. Break service tend. Life relationship wrong wife center to sometimes.\nIndustry one politics figure particular. Work white rather want stock science. Impact loss life major."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
