@@ -1,0 +1,25 @@
+{
+    "name": "Marc Sellers",
+    "age": 72,
+    "address": {
+        "street": "Cole Drive",
+        "city": "East Williamfort",
+        "state": "Utah",
+        "zip": "36592"
+    },
+    "contact": {
+        "phone": "001-439-363-7186x890",
+        "servicePhone": "800417282"
+    },
+    "birthday": "1953-04-01",
+    "ip": "199.56.231.98",
+    "foo": "bar",
+    "profile": {
+        "about": "Individual a clearly shoulder indeed every ground. Weight military official son check ten medical nature. Finish billion knowledge.",
+        "bio": "Not game high. Common field wrong marriage policy. Congress coach pick interview see visit pass."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
