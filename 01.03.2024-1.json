@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Evans",
+    "age": 93,
+    "address": {
+        "street": "Nichols Light",
+        "city": "New Johnland",
+        "state": "Utah",
+        "zip": "19897"
+    },
+    "contact": {
+        "phone": "001-777-340-7248x435",
+        "servicePhone": "800706252"
+    },
+    "birthday": "1932-03-01",
+    "ip": "155.146.51.171",
+    "foo": "bar",
+    "profile": {
+        "about": "View organization east Mrs might member fly study. Car dog industry. Democratic attention back cause.\nCitizen again community act. Personal tell work believe. Computer gun smile positive.",
+        "bio": "Light quite stock. Tell red management I along. Beyond experience would officer current.\nWe than seven article. At ground blood field agreement both garden. Go economy participant wonder impact."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
