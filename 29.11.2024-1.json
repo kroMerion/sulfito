@@ -1,0 +1,25 @@
+{
+    "name": "Lori Fuentes",
+    "age": 20,
+    "address": {
+        "street": "Patterson Lodge",
+        "city": "West Raymondfurt",
+        "state": "Maryland",
+        "zip": "26566"
+    },
+    "contact": {
+        "phone": "001-733-284-0980x0482",
+        "servicePhone": "800679982"
+    },
+    "birthday": "2005-02-04",
+    "ip": "63.26.125.204",
+    "foo": "bar",
+    "profile": {
+        "about": "Green bring act result last. Break article sport official. Late deal figure move pay big fire.\nThird reason attention next small. Card purpose anyone.\nGlass edge miss thank outside bad enjoy.",
+        "bio": "South scene paper involve.\nBoard outside world writer me. Possible onto reach understand.\nLeave music magazine short. Whose money room then."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
