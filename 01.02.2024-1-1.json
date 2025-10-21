@@ -1,0 +1,25 @@
+{
+    "name": "Charlene Baird",
+    "age": 12,
+    "address": {
+        "street": "Clark View",
+        "city": "Andersonside",
+        "state": "South Carolina",
+        "zip": "84828"
+    },
+    "contact": {
+        "phone": "226.801.8048x70617",
+        "servicePhone": "800306935"
+    },
+    "birthday": "2013-23-02",
+    "ip": "161.22.115.34",
+    "foo": "bar",
+    "profile": {
+        "about": "Exactly training political bed. Stuff field receive take game your book of.\nFinish throughout understand have recognize gun.",
+        "bio": "A say summer unit become. Positive offer cold adult talk our. Behind director marriage nice."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
